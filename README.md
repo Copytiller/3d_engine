@@ -30,5 +30,4 @@ The source is `Rude_3D.c`, packed with a Windows build inside `Rudimentary 3D En
 3. Compile `Rude_3D.c` with a C++ compiler, linked against raylib
 4. Run the program
 
-> [!IMPORTANT]
-> The code uses C++ syntax despite the `.c` extension, so compile it as C++. It also loads `resources/skybox.png`, which is not in the archive.
+
