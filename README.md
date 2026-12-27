@@ -1,4 +1,4 @@
-[README_3d_engine.md](https://github.com/user-attachments/files/36882920/README_3d_engine.md)
+
 # 3D Engine
 A rudimentary first-person 3D engine written in C++ with raylib, for moving around a scene and drawing with lines and shapes in 3D.
 
